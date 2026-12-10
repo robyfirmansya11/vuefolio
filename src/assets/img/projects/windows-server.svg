@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" fill="none">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#DCE7F2" stroke-opacity=".06"/>
+    </pattern>
+    <linearGradient id="bg" x1="90" y1="45" x2="650" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#203B5A"/><stop offset="1" stop-color="#101D2E"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="420" rx="28" fill="url(#bg)"/>
+  <rect width="720" height="420" rx="28" fill="url(#grid)"/>
+  <g fill="#16283C" stroke="#6D9AC0" stroke-width="2">
+    <rect x="82" y="86" width="194" height="84" rx="14"/>
+    <rect x="82" y="188" width="194" height="84" rx="14"/>
+    <rect x="82" y="290" width="194" height="54" rx="14"/>
+  </g>
+  <g fill="#82C8F4">
+    <circle cx="108" cy="113" r="5"/><circle cx="125" cy="113" r="5"/><circle cx="142" cy="113" r="5"/>
+    <circle cx="108" cy="215" r="5"/><circle cx="125" cy="215" r="5"/><circle cx="142" cy="215" r="5"/>
+    <circle cx="108" cy="316" r="5"/><circle cx="125" cy="316" r="5"/><circle cx="142" cy="316" r="5"/>
+  </g>
+  <g fill="#E5EFF9" font-family="Arial,sans-serif" font-size="13" font-weight="700">
+    <text x="105" y="145">ACTIVE DIRECTORY</text>
+    <text x="105" y="247">IIS · WEB SERVICES</text>
+    <text x="105" y="337">FILE SERVICES</text>
+  </g>
+  <path d="M276 128h76M276 230h76M276 317h76M352 128v189" stroke="#70B6E8" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="352" cy="128" r="6" fill="#A3D9F7"/><circle cx="352" cy="230" r="6" fill="#A3D9F7"/><circle cx="352" cy="317" r="6" fill="#A3D9F7"/>
+  <g fill="#F4F8FC" stroke="#99B8D4" stroke-width="2">
+    <rect x="397" y="79" width="222" height="72" rx="14"/>
+    <rect x="397" y="175" width="222" height="72" rx="14"/>
+    <rect x="397" y="271" width="222" height="72" rx="14"/>
+  </g>
+  <g fill="#2C5C80" font-family="Arial,sans-serif">
+    <text x="425" y="109" font-size="12" font-weight="700" letter-spacing="1.2">DIRECTORY & ACCESS</text>
+    <text x="425" y="130" font-size="11" fill="#58768F">Users · Groups · Policies</text>
+    <text x="425" y="205" font-size="12" font-weight="700" letter-spacing="1.2">WEB & INTERNAL APPS</text>
+    <text x="425" y="226" font-size="11" fill="#58768F">IIS · Application hosting</text>
+    <text x="425" y="301" font-size="12" font-weight="700" letter-spacing="1.2">DATA & RECOVERY</text>
+    <text x="425" y="322" font-size="11" fill="#58768F">File sharing · NAS · Backup</text>
+  </g>
+  <text x="360" y="387" fill="#D8E9F7" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2" text-anchor="middle">WINDOWS SERVER · INFRASTRUCTURE</text>
+</svg>

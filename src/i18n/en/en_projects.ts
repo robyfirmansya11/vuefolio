@@ -15,6 +15,22 @@ const projects: Projects = {
       url: ''
     },
     {
+      name: 'Windows Server & Infrastructure Services',
+      techstack: [
+        'Windows Server 2016/2022',
+        'Active Directory',
+        'IIS',
+        'File Sharing',
+        'NAS',
+        'Backup & Disaster Recovery'
+      ],
+      image: 'windows-server.svg',
+      description:
+        'Windows Server administration with Active Directory, IIS, and file sharing. Supporting experience includes NAS, data and database backups, and disaster recovery on Google Cloud Platform.',
+      src: '',
+      url: ''
+    },
+    {
       name: 'IN-SYS — PT Bumi Morowali Utama',
       techstack: ['Web application', 'Internal systems'],
       image: 'insys-dashboard.svg',

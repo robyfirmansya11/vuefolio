@@ -47,6 +47,36 @@ const projects: Projects = {
         'Internal system development for PT Bumi Morowali Utama using PHP and Laravel, with MySQL as the database and Flutter (Dart) for the application. Visit the portal; some features may require a company account.',
       src: '',
       url: 'https://insys.bumimorowaliutama.com/'
+    },
+    {
+      name: 'IT Support & Hardware Maintenance',
+      techstack: [
+        'Cable crimping',
+        'Server management',
+        'Windows & software installation',
+        'PC assembly',
+        'RAM / SSD upgrades',
+        'Laptop LCD replacement',
+        'Printer / copier / scanner troubleshooting'
+      ],
+      image: 'https://upload.wikimedia.org/wikipedia/commons/2/26/Windows_Server_logo.svg',
+      description:
+        'Hands-on device and infrastructure support, including cable crimping, server management, Windows and software installation, RAM upgrades, PC assembly, SSD upgrades, laptop LCD replacement, and troubleshooting printers, photocopiers, and scanners.',
+      src: '',
+      url: ''
+    },
+    {
+      name: 'Graphic Design & Video Editing',
+      techstack: ['Adobe Photoshop', 'CorelDRAW', 'Video editing', 'Canva'],
+      logos: [
+        { name: 'Adobe Photoshop', src: 'https://cdn.simpleicons.org/adobephotoshop/31A8FF' },
+        { name: 'CorelDRAW', src: 'https://cdn.simpleicons.org/coreldraw/000000' },
+        { name: 'Canva', src: 'https://cdn.simpleicons.org/canva/00C4CC' }
+      ],
+      description:
+        'Create graphic design and visual assets, edit images, and produce video edits using Adobe Photoshop, CorelDRAW, and Canva.',
+      src: '',
+      url: ''
     }
   ],
   other: []

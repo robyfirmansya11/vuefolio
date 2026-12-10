@@ -63,7 +63,20 @@
             <span class="t_over"></span>
             <span class="t_over"></span>
             <span class="t_over"></span>
-            <div class="tilt-box flex min-h-[220px] items-center justify-center rounded-xl bg-slate-50 p-8 sm:min-h-[280px]">
+            <div
+              v-if="logos.length"
+              class="tilt-box flex min-h-[220px] flex-wrap items-center justify-center gap-5 rounded-xl bg-slate-50 p-8 sm:min-h-[280px]"
+            >
+              <img
+                v-for="logo in logos"
+                :key="logo.name"
+                :src="logo.src"
+                :alt="logo.name + ' logo'"
+                :title="logo.name"
+                class="max-h-[100px] max-w-[38%] object-contain sm:max-h-[130px]"
+              />
+            </div>
+            <div v-else class="tilt-box flex min-h-[220px] items-center justify-center rounded-xl bg-slate-50 p-8 sm:min-h-[280px]">
               <img
                 :src="getImageUrl()"
                 :alt="name + ' logo'"
@@ -82,6 +95,8 @@ import GlassButton from '@/components/GlassButton.vue'
 import WebIcon from '@/components/icons/WebIcon.vue'
 import GithubIcon from '@/components/icons/GithubIcon.vue'
 
+type BrandLogo = { name: string; src: string }
+
 const props = defineProps({
   name: {
     type: String,
@@ -94,6 +109,10 @@ const props = defineProps({
   image: {
     type: String,
     default: 'https://via.placeholder.com/300'
+  },
+  logos: {
+    type: Array as () => BrandLogo[],
+    default: () => []
   },
   url: {
     type: String,
@@ -112,6 +131,8 @@ const props = defineProps({
     required: false
   }
 })
+
+const logos = props.logos
 
 const getImageUrl = () => {
   if (props.image.startsWith('https://') || props.image.startsWith('http://')) {

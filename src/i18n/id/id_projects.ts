@@ -47,6 +47,36 @@ const projects: Projects = {
         'Pengembangan internal system IN-SYS untuk PT Bumi Morowali Utama menggunakan PHP dan Laravel, dengan MySQL sebagai basis data serta Flutter (Dart) untuk aplikasi. Buka portal; akses fitur dapat memerlukan akun perusahaan.',
       src: '',
       url: 'https://insys.bumimorowaliutama.com/'
+    },
+    {
+      name: 'Dukungan IT & Perawatan Perangkat',
+      techstack: [
+        'Crimping kabel',
+        'Manajemen server',
+        'Instalasi Windows & software',
+        'Rakit PC',
+        'Upgrade RAM / SSD',
+        'Ganti LCD laptop',
+        'Troubleshooting printer / mesin fotokopi / scanner'
+      ],
+      image: 'https://upload.wikimedia.org/wikipedia/commons/2/26/Windows_Server_logo.svg',
+      description:
+        'Pengalaman dukungan perangkat dan infrastruktur, mencakup crimping kabel, pengelolaan server, instalasi Windows dan software, penambahan RAM, perakitan PC, upgrade SSD, penggantian LCD laptop, serta troubleshooting printer, mesin fotokopi, dan scanner.',
+      src: '',
+      url: ''
+    },
+    {
+      name: 'Desain Grafis & Editing Video',
+      techstack: ['Adobe Photoshop', 'CorelDRAW', 'Video editing', 'Canva'],
+      logos: [
+        { name: 'Adobe Photoshop', src: 'https://cdn.simpleicons.org/adobephotoshop/31A8FF' },
+        { name: 'CorelDRAW', src: 'https://cdn.simpleicons.org/coreldraw/000000' },
+        { name: 'Canva', src: 'https://cdn.simpleicons.org/canva/00C4CC' }
+      ],
+      description:
+        'Membuat materi desain grafis dan visual, mengolah gambar, serta mengedit video menggunakan Adobe Photoshop, CorelDRAW, dan Canva.',
+      src: '',
+      url: ''
     }
   ],
   other: []

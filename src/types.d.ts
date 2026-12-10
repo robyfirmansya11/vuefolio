@@ -51,6 +51,7 @@ export interface ProjectEntry {
   name: string
   techstack: string[]
   image?: string
+  logos?: Array<{ name: string; src: string }>
   description: string
   src: string
   url: string

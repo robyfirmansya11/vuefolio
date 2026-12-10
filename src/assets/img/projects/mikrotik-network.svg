@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" fill="none">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#D8E5DF" stroke-opacity=".08"/>
+    </pattern>
+    <linearGradient id="glow" x1="136" y1="42" x2="590" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34D399" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="420" rx="28" fill="#0D1B22"/>
+  <rect width="720" height="420" rx="28" fill="url(#grid)"/>
+  <circle cx="360" cy="210" r="190" fill="url(#glow)"/>
+  <g stroke="#44D7A0" stroke-width="3" stroke-opacity=".75">
+    <path d="M360 204 184 111M360 204l176-93M360 224l-176 92M360 224l176 92"/>
+  </g>
+  <g fill="#102B28" stroke="#44D7A0" stroke-width="2">
+    <rect x="96" y="71" width="176" height="80" rx="16"/>
+    <rect x="448" y="71" width="176" height="80" rx="16"/>
+    <rect x="96" y="270" width="176" height="80" rx="16"/>
+    <rect x="448" y="270" width="176" height="80" rx="16"/>
+  </g>
+  <g fill="#A7F3D0">
+    <circle cx="126" cy="101" r="5"/><circle cx="142" cy="101" r="5"/><circle cx="158" cy="101" r="5"/>
+    <circle cx="478" cy="101" r="5"/><circle cx="494" cy="101" r="5"/><circle cx="510" cy="101" r="5"/>
+    <circle cx="126" cy="300" r="5"/><circle cx="142" cy="300" r="5"/><circle cx="158" cy="300" r="5"/>
+    <circle cx="478" cy="300" r="5"/><circle cx="494" cy="300" r="5"/><circle cx="510" cy="300" r="5"/>
+  </g>
+  <rect x="274" y="164" width="172" height="92" rx="22" fill="#F5F7F2"/>
+  <path d="M302 190h116M302 202h116" stroke="#0D1B22" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="310" cy="230" r="5" fill="#10B981"/><circle cx="326" cy="230" r="5" fill="#10B981"/><circle cx="342" cy="230" r="5" fill="#10B981"/>
+  <text x="360" y="387" fill="#E7F5EE" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3" text-anchor="middle">MIKROTIK · NETWORK INFRASTRUCTURE</text>
+</svg>

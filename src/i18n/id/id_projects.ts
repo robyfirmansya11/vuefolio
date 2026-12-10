@@ -1,25 +1,27 @@
 import type { Projects } from '@/types'
 
 const projects: Projects = {
-  title: 'Sertifikasi & Pelatihan',
+  title: 'Proyek',
   source: 'GitHub',
-  website: 'Situs web',
+  website: 'Buka website',
   main: [
     {
-      name: 'Full Stack JavaScript - Level Advanced',
-      techstack: ['JavaScript', 'Full Stack', 'API', 'PostgreSQL'],
-      image: 'Javascript-Advanced.webp',
-      description: 'Sertifikasi pelatihan lanjutan Full Stack JavaScript dari ITBox.',
+      name: 'Infrastruktur Jaringan MikroTik',
+      techstack: ['MikroTik', 'RouterOS', 'Infrastruktur jaringan'],
+      image: 'mikrotik-network.svg',
+      description:
+        'Pengalaman menggunakan perangkat MikroTik untuk pengelolaan jaringan. Rincian topologi, konfigurasi, dan hasil dapat ditambahkan sesuai cakupan proyek.',
       src: '',
-      url: 'https://itbox.id/'
+      url: ''
     },
     {
-      name: 'Computer Network Course - Level Advanced',
-      techstack: ['Jaringan', 'TCP/IP', 'Cisco Packet Tracer', 'Konfigurasi Router'],
-      image: 'NetworkCourse_advanced.webp',
-      description: 'Sertifikasi pelatihan lanjutan jaringan komputer dari ITBox.',
+      name: 'IN-SYS — PT Bumi Morowali Utama',
+      techstack: ['Web application', 'Internal systems'],
+      image: 'insys-dashboard.svg',
+      description:
+        'Portal IN-SYS pada domain PT Bumi Morowali Utama. Buka situs untuk melihat aplikasinya; akses fitur dapat memerlukan akun perusahaan.',
       src: '',
-      url: 'https://itbox.id/'
+      url: 'https://insys.bumimorowaliutama.com/'
     }
   ],
   other: []

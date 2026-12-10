@@ -41,10 +41,10 @@ const projects: Projects = {
     },
     {
       name: 'IN-SYS — PT Bumi Morowali Utama',
-      techstack: ['Web application', 'Internal systems'],
+      techstack: ['PHP', 'Dart', 'Laravel', 'MySQL', 'Flutter'],
       image: 'https://insys.bumimorowaliutama.com/Logo_InSys.png',
       description:
-        'Portal IN-SYS pada domain PT Bumi Morowali Utama. Buka situs untuk melihat aplikasinya; akses fitur dapat memerlukan akun perusahaan.',
+        'Pengembangan internal system IN-SYS untuk PT Bumi Morowali Utama menggunakan PHP dan Laravel, dengan MySQL sebagai basis data serta Flutter (Dart) untuk aplikasi. Buka portal; akses fitur dapat memerlukan akun perusahaan.',
       src: '',
       url: 'https://insys.bumimorowaliutama.com/'
     }

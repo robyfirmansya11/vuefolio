@@ -8,7 +8,7 @@ const projects: Projects = {
     {
       name: 'MikroTik Network Infrastructure',
       techstack: ['MikroTik', 'RouterOS', 'Network infrastructure'],
-      image: 'mikrotik-network.svg',
+      image: 'https://mikrotik.com/logo/library/logo/SVG/MT_Black.svg',
       description:
         'Experience using MikroTik devices for network administration. Topology, configuration details, and outcomes can be added to match the project scope.',
       src: '',
@@ -24,7 +24,7 @@ const projects: Projects = {
         'NAS',
         'Backup & Disaster Recovery'
       ],
-      image: 'windows-server.svg',
+      image: 'https://upload.wikimedia.org/wikipedia/commons/2/26/Windows_Server_logo.svg',
       description:
         'Windows Server administration with Active Directory, IIS, and file sharing. Supporting experience includes NAS, data and database backups, and disaster recovery on Google Cloud Platform.',
       src: '',
@@ -33,7 +33,7 @@ const projects: Projects = {
     {
       name: 'TrueNAS — File Sharing & Backup',
       techstack: ['TrueNAS', 'NAS', 'File sharing', 'Backup'],
-      image: 'truenas-storage.svg',
+      image: 'https://www.truenas.com/wp-content/uploads/2026/02/truenas-logo-full-color-rgb.png',
       description:
         'Experience managing TrueNAS-based storage/NAS for file sharing and backups. Device details and implementation can be expanded to match the project scope.',
       src: '',
@@ -42,7 +42,7 @@ const projects: Projects = {
     {
       name: 'IN-SYS — PT Bumi Morowali Utama',
       techstack: ['Web application', 'Internal systems'],
-      image: 'insys-dashboard.svg',
+      image: 'https://insys.bumimorowaliutama.com/Logo_InSys.png',
       description:
         'IN-SYS portal on the PT Bumi Morowali Utama domain. Visit the site to view the application; some features may require a company account.',
       src: '',

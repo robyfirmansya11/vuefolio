@@ -8,7 +8,7 @@ const projects: Projects = {
     {
       name: 'Infrastruktur Jaringan MikroTik',
       techstack: ['MikroTik', 'RouterOS', 'Infrastruktur jaringan'],
-      image: 'mikrotik-network.svg',
+      image: 'https://mikrotik.com/logo/library/logo/SVG/MT_Black.svg',
       description:
         'Pengalaman menggunakan perangkat MikroTik untuk pengelolaan jaringan. Rincian topologi, konfigurasi, dan hasil dapat ditambahkan sesuai cakupan proyek.',
       src: '',
@@ -24,7 +24,7 @@ const projects: Projects = {
         'NAS',
         'Backup & Disaster Recovery'
       ],
-      image: 'windows-server.svg',
+      image: 'https://upload.wikimedia.org/wikipedia/commons/2/26/Windows_Server_logo.svg',
       description:
         'Administrasi Windows Server dengan Active Directory, IIS, dan file sharing. Pengalaman pendukung mencakup NAS, backup data dan database, serta disaster recovery di Google Cloud Platform.',
       src: '',
@@ -33,7 +33,7 @@ const projects: Projects = {
     {
       name: 'TrueNAS — File Sharing & Backup',
       techstack: ['TrueNAS', 'NAS', 'File sharing', 'Backup'],
-      image: 'truenas-storage.svg',
+      image: 'https://www.truenas.com/wp-content/uploads/2026/02/truenas-logo-full-color-rgb.png',
       description:
         'Pengalaman pengelolaan storage/NAS berbasis TrueNAS untuk file sharing dan backup. Detail perangkat dan implementasi dapat dilengkapi sesuai cakupan proyek.',
       src: '',
@@ -42,7 +42,7 @@ const projects: Projects = {
     {
       name: 'IN-SYS — PT Bumi Morowali Utama',
       techstack: ['Web application', 'Internal systems'],
-      image: 'insys-dashboard.svg',
+      image: 'https://insys.bumimorowaliutama.com/Logo_InSys.png',
       description:
         'Portal IN-SYS pada domain PT Bumi Morowali Utama. Buka situs untuk melihat aplikasinya; akses fitur dapat memerlukan akun perusahaan.',
       src: '',

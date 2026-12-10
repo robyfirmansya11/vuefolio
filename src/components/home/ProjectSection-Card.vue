@@ -51,7 +51,7 @@
           </a>
         </div>
       </div>
-      <div class="group mx-auto max-w-[90vw] px-6 md:w-1/2 md:px-0">
+      <div class="group mx-auto w-full max-w-[90vw] px-6 md:w-1/2 md:px-0">
         <div class="container">
           <div class="tilt-box-wrap">
             <span class="t_over"></span>
@@ -63,11 +63,11 @@
             <span class="t_over"></span>
             <span class="t_over"></span>
             <span class="t_over"></span>
-            <div class="tilt-box">
+            <div class="tilt-box flex min-h-[220px] items-center justify-center rounded-xl bg-slate-50 p-8 sm:min-h-[280px]">
               <img
                 :src="getImageUrl()"
-                :alt="name + ' main image'"
-                class="mx-auto object-cover object-center sm:max-h-[300px]"
+                :alt="name + ' logo'"
+                class="mx-auto max-h-[150px] max-w-full object-contain sm:max-h-[190px]"
               />
             </div>
           </div>
@@ -114,6 +114,9 @@ const props = defineProps({
 })
 
 const getImageUrl = () => {
+  if (props.image.startsWith('https://') || props.image.startsWith('http://')) {
+    return props.image
+  }
   return new URL(`../../assets/img/projects/${props.image}`, import.meta.url).href
 }
 </script>

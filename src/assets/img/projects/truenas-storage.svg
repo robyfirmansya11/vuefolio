@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" fill="none">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#E4E9F4" stroke-opacity=".06"/>
+    </pattern>
+    <linearGradient id="bg" x1="80" y1="42" x2="648" y2="382" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#25243E"/><stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="420" rx="28" fill="url(#bg)"/>
+  <rect width="720" height="420" rx="28" fill="url(#grid)"/>
+  <circle cx="554" cy="205" r="150" fill="#6856C5" fill-opacity=".12"/>
+  <g fill="#F5F4FF" stroke="#A9A2E8" stroke-width="2">
+    <rect x="112" y="90" width="282" height="72" rx="14"/>
+    <rect x="112" y="174" width="282" height="72" rx="14"/>
+    <rect x="112" y="258" width="282" height="72" rx="14"/>
+  </g>
+  <g fill="#6257B8">
+    <circle cx="147" cy="126" r="6"/><circle cx="168" cy="126" r="6"/><circle cx="189" cy="126" r="6"/>
+    <circle cx="147" cy="210" r="6"/><circle cx="168" cy="210" r="6"/><circle cx="189" cy="210" r="6"/>
+    <circle cx="147" cy="294" r="6"/><circle cx="168" cy="294" r="6"/><circle cx="189" cy="294" r="6"/>
+  </g>
+  <g fill="#352E74">
+    <rect x="217" y="114" width="146" height="8" rx="4"/><rect x="217" y="130" width="108" height="7" rx="3.5"/>
+    <rect x="217" y="198" width="146" height="8" rx="4"/><rect x="217" y="214" width="122" height="7" rx="3.5"/>
+    <rect x="217" y="282" width="146" height="8" rx="4"/><rect x="217" y="298" width="94" height="7" rx="3.5"/>
+  </g>
+  <path d="M396 126h49m-49 84h49m-49 84h49" stroke="#A99AFB" stroke-width="3" stroke-linecap="round"/>
+  <path d="M446 126v168" stroke="#A99AFB" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 8"/>
+  <g fill="#1D2940" stroke="#8F84E6" stroke-width="2">
+    <path d="M514 101h94l35 35v127l-35 35h-94l-35-35V136l35-35Z"/>
+  </g>
+  <g fill="#B9AEFF">
+    <rect x="530" y="150" width="60" height="14" rx="7"/><rect x="530" y="177" width="60" height="14" rx="7"/><rect x="530" y="204" width="60" height="14" rx="7"/>
+  </g>
+  <circle cx="606" cy="157" r="4" fill="#66D1A3"/><circle cx="606" cy="184" r="4" fill="#66D1A3"/><circle cx="606" cy="211" r="4" fill="#66D1A3"/>
+  <text x="360" y="387" fill="#E7E4FF" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2" text-anchor="middle">TRUENAS · STORAGE · FILE SHARING</text>
+</svg>

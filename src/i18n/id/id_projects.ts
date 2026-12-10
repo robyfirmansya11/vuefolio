@@ -31,6 +31,15 @@ const projects: Projects = {
       url: ''
     },
     {
+      name: 'TrueNAS — File Sharing & Backup',
+      techstack: ['TrueNAS', 'NAS', 'File sharing', 'Backup'],
+      image: 'truenas-storage.svg',
+      description:
+        'Pengalaman pengelolaan storage/NAS berbasis TrueNAS untuk file sharing dan backup. Detail perangkat dan implementasi dapat dilengkapi sesuai cakupan proyek.',
+      src: '',
+      url: ''
+    },
+    {
       name: 'IN-SYS — PT Bumi Morowali Utama',
       techstack: ['Web application', 'Internal systems'],
       image: 'insys-dashboard.svg',

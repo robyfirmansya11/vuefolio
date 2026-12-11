@@ -1,9 +1,9 @@
 <template>
-  <article class="relative w-full rounded-xl border bg-white py-6 shadow-md">
+  <article class="project-card relative w-full">
     <div class="relative flex flex-col gap-2 font-medium md:flex-row">
       <div class="order-2 flex w-full flex-col justify-center gap-y-2 px-6 py-3 md:w-1/2 md:px-2">
         <h2
-          class="open-sans text-ltext1 text-center text-2xl font-bold text-slate-700 sm:text-start sm:text-4xl"
+          class="open-sans text-center text-2xl sm:text-start sm:text-4xl"
         >
           {{ name }}
         </h2>
@@ -13,7 +13,7 @@
           <span
             v-for="tech in techstack"
             :key="tech.toLowerCase()"
-            class="relative flex flex-nowrap whitespace-nowrap rounded-md bg-base-200 px-2 py-1 text-xs font-normal sm:text-sm"
+            class="project-tag relative flex flex-nowrap whitespace-nowrap px-2 py-1 text-xs font-normal sm:text-sm"
           >
             {{ tech }}
           </span>
@@ -65,7 +65,7 @@
             <span class="t_over"></span>
             <div
               v-if="logos.length"
-              class="tilt-box flex min-h-[220px] flex-wrap items-center justify-center gap-5 rounded-xl bg-slate-50 p-8 sm:min-h-[280px]"
+              class="project-logo-stage tilt-box flex min-h-[220px] flex-wrap items-center justify-center gap-5 p-8 sm:min-h-[280px]"
             >
               <img
                 v-for="logo in logos"
@@ -76,7 +76,7 @@
                 class="max-h-[100px] max-w-[38%] object-contain sm:max-h-[130px]"
               />
             </div>
-            <div v-else class="tilt-box flex min-h-[220px] items-center justify-center rounded-xl bg-slate-50 p-8 sm:min-h-[280px]">
+            <div v-else class="project-logo-stage tilt-box flex min-h-[220px] items-center justify-center p-8 sm:min-h-[280px]">
               <img
                 :src="getImageUrl()"
                 :alt="name + ' logo'"

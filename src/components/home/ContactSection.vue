@@ -2,7 +2,7 @@
   <section
     id="contact"
     name="contact"
-    class="relative flex min-h-[100ch] w-full items-center justify-center bg-[#fff] pb-10"
+    class="relative flex min-h-screen w-full items-center justify-center bg-black"
   >
     <div class="custom-shape-divider-top-1714946600">
       <svg
@@ -18,7 +18,7 @@
         ></path>
       </svg>
     </div>
-    <div class="content mt-10">
+    <div class="content">
       <h1 class="section__title">
         {{ $t('contact.title') }}
       </h1>
@@ -26,7 +26,7 @@
         <p class="source-sans text-center sm:text-lg">
           {{ $t('contact.description') }}
         </p>
-        <span class="h-1 w-full bg-gradient-to-r from-transparent via-neutral-300 to-transparent" />
+        <span class="h-px w-full bg-white/10" />
         <span class="text-center">
           <p class="source-sans text-center sm:text-lg">
             {{ $t('contact.social') }}
@@ -51,7 +51,7 @@
                 :class="
                   copied
                     ? 'cursor-default bg-neutral-600'
-                    : 'cursor-pointer bg-primary-800 hover:bg-primary-900 '
+                    : 'cursor-pointer bg-[#8052ff] hover:bg-[#7041f3]'
                 "
               >
                 <span
@@ -154,7 +154,7 @@
             </a>
           </div>
         </span>
-        <span class="h-1 w-full bg-gradient-to-r from-transparent via-neutral-300 to-transparent" />
+        <span class="h-px w-full bg-white/10" />
         <div class="flex w-full flex-col justify-center text-center">
           <p class="source-sans text-center sm:text-lg">
             {{ $t('contact.form') }}
@@ -181,13 +181,17 @@ import FacebookIcon from '@/components/icons/FacebookIcon.vue'
 const email = 'robyfirmansyah011@gmail.com'
 const copied = ref(false)
 
-function copyEmail() {
+async function copyEmail() {
   if (copied.value) return
-  navigator.clipboard.writeText(email)
-  copied.value = true
-  setTimeout(() => {
-    copied.value = false
-  }, 2000)
+  try {
+    await navigator.clipboard.writeText(email)
+    copied.value = true
+    setTimeout(() => {
+      copied.value = false
+    }, 2000)
+  } catch {
+    window.location.href = `mailto:${email}`
+  }
 }
 </script>
 

@@ -1,5 +1,5 @@
 <template>
-  <form class="mx-auto max-w-sm">
+  <div class="language-picker relative inline-flex">
     <div
       v-if="langDropdown"
       class="absolute left-0 top-0 h-screen w-screen"
@@ -9,7 +9,10 @@
       <button
         id="states-button"
         @click="langDropdown = !langDropdown"
-        class="dropdown-toggle z-10 inline-flex flex-shrink-0 items-center gap-x-2 rounded-lg border border-gray-200 bg-gray-50/50 px-4 py-2.5 text-center text-sm font-semibold uppercase text-gray-800 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-100"
+        :aria-expanded="langDropdown"
+        aria-haspopup="true"
+        aria-controls="dropdown-states"
+        class="language-toggle dropdown-toggle z-10 inline-flex flex-shrink-0 items-center gap-x-2 rounded-full px-3 py-2 text-center text-xs font-semibold uppercase tracking-widest"
         type="button"
       >
         <component :is="selectedLanguageFlag" class="h-5 w-5 rounded-full shadow-sm transition hover:scale-110" />
@@ -19,13 +22,14 @@
       <div
         v-if="langDropdown"
         id="dropdown-states"
-        class="absolute top-10 z-10 w-44 divide-y divide-gray-100 rounded-lg bg-white shadow"
+        class="language-menu absolute right-0 top-11 z-10 w-44 rounded-2xl p-1 shadow-xl"
       >
-        <ul class="py-2 text-sm text-gray-700" aria-labelledby="states-button">
+        <ul class="py-1 text-sm text-gray-200" aria-labelledby="states-button" role="menu">
           <li v-for="option in languageOptions" :key="option.language">
             <button
               type="button"
-              class="flex w-full items-center gap-2 px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
+              role="menuitem"
+              class="language-option flex w-full items-center gap-2 rounded-xl px-4 py-2.5 text-sm"
               @click="changeLanguage(option)"
             >
               <component :is="option.flagIcon" class="h-5 w-5 rounded-full shadow-sm transition hover:scale-110" /> {{ option.language }}
@@ -34,7 +38,7 @@
         </ul>
       </div>
     </div>
-  </form>
+  </div>
 </template>
 
 <script lang="ts" setup>
@@ -70,4 +74,29 @@ const changeLanguage = (option: OptionObject) => {
 }
 </script>
 
-<style></style>
+<style scoped>
+.language-toggle {
+  color: #bdbdbd;
+  transition: color 180ms ease;
+}
+
+.language-toggle:hover {
+  color: #fff;
+}
+
+.language-menu {
+  border: 1px solid #292929;
+  background: #0b0b0b;
+}
+
+.language-option {
+  color: #bdbdbd;
+  text-align: left;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.language-option:hover {
+  background: #181818;
+  color: #fff;
+}
+</style>

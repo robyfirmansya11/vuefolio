@@ -1,12 +1,12 @@
 <template>
   <li
-    class="before: relative pb-8 before:absolute before:left-[-35px] before:top-[6px] before:z-[1] before:h-4 before:w-4 before:rounded-full before:bg-primary-900"
+    class="relative pb-10 before:absolute before:left-[-35px] before:top-[6px] before:z-[1] before:h-3 before:w-3 before:rounded-full before:bg-[#8052ff]"
   >
     <article>
-      <h1 class="open-sans text-xl font-bold text-primary-900">
+      <h1 class="open-sans text-xl font-normal tracking-tight text-white">
         {{ props.position }}
       </h1>
-      <time class="gap-2 font-mono text-sm font-semibold text-gray-700 sm:flex sm:text-sm">
+      <time class="gap-2 font-mono text-xs font-normal text-[#9a9a9a] sm:flex sm:text-sm">
         {{ getDate(props.startDate) }} - {{ getDate(props.endDate) }}
         <p>({{ getTimeBetween(props.startDate, props.endDate) }})</p>
       </time>

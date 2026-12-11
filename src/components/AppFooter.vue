@@ -1,9 +1,9 @@
 <template>
   <footer
-    class="divide-y bg-gradient-to-t from-base-500 from-95% to-transparent px-4 text-gray-100"
+    class="portfolio-footer divide-y px-4"
   >
     <div
-      class="content mx-auto flex flex-col justify-between space-y-10 py-6 pt-12 lg:flex-row lg:space-y-0"
+      class="content mx-auto flex flex-col justify-between space-y-10 py-10 lg:flex-row lg:space-y-0"
     >
       <div class="lg:w-1/3">
         <div class="flex items-center space-x-2">
@@ -72,16 +72,16 @@
               <animate fill="freeze" attributeName="height" begin="0.8s" dur="0.6s" values="0;5" />
             </rect>
           </svg>
-          <h1 class="self-center text-2xl font-semibold">Roby Firmansyah</h1>
+        <h1 class="self-center text-xl font-normal tracking-tight text-white">Roby Firmansyah</h1>
         </div>
         <!-- Leave one attribution, delete the other -->
 
-        <span class="text-sm">
+        <span class="text-sm text-[#9a9a9a]">
           Thank you for visiting my portfolio.
           <br />Here are some useful links:
         </span>
         <br />
-        <span name="attribution 1" class="text-xs text-gray-400"
+        <span name="attribution 1" class="text-xs text-[#777]"
           >Made with
           <a href="https://robyfirmansyah.my.id" target="_blank">RobyFirmansyah</a></span
         >
@@ -178,7 +178,9 @@
         </div>
       </div>
     </div>
-    <div class="py-3 text-center text-sm">© {{ new Date().getFullYear() }} Roby Firmansyah.</div>
+    <div class="content border-t border-white/10 py-4 text-center text-xs tracking-wide text-[#777]">
+      © {{ new Date().getFullYear() }} Roby Firmansyah.
+    </div>
   </footer>
 </template>
 
@@ -188,3 +190,18 @@ import FacebookIcon from './icons/FacebookIcon.vue'
 import GithubIcon from './icons/GithubIcon.vue'
 import LinkedinIcon from './icons/LinkedinIcon.vue'
 </script>
+
+<style scoped>
+.portfolio-footer {
+  background: #000;
+  color: #9a9a9a;
+}
+
+.portfolio-footer > div:first-child {
+  border-color: rgb(255 255 255 / 10%);
+}
+
+.portfolio-footer a:hover {
+  color: #fff;
+}
+</style>

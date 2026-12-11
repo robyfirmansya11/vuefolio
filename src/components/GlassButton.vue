@@ -81,9 +81,10 @@ const bgClass = computed(() => {
   border: none;
   background-color: transparent;
   position: relative;
-  border-radius: 6px;
+  border-radius: 9999px;
+  background: #8052ff;
   z-index: 1;
-  transition: all 0.3s;
+  transition: transform 180ms ease, background-color 180ms ease;
 }
 
 .glass-button:not([disabled]) {
@@ -101,12 +102,13 @@ const bgClass = computed(() => {
   align-items: center;
   justify-content: center;
   background-color: transparent;
-  backdrop-filter: blur(0px);
-  letter-spacing: 0.5px;
-  border-radius: 10px;
-  transition: all 0.3s;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  border-radius: 9999px;
+  transition: transform 180ms ease, filter 180ms ease;
   z-index: 1;
-  border: 1px solid rgba(156, 156, 156, 0.466);
+  border: 0;
 }
 
 .glass-button:disabled {
@@ -119,18 +121,21 @@ const bgClass = computed(() => {
   width: 100%;
   height: 100%;
   z-index: 0;
-  border-radius: 10px;
+  display: none;
   pointer-events: none;
-  transition: all 0.3s;
 }
 
 .glass-button:not([disabled]):hover .glass-button__bg {
-  transform: translate(5px, 5px);
-  box-shadow: 5px 5px 5px 0px #0000003a;
+  transform: none;
 }
 
 .glass-button:not([disabled]):hover .glass-button__content {
-  background-color: #00000017;
-  backdrop-filter: blur(4px);
+  filter: brightness(1.12);
+  transform: translateY(-2px);
+}
+
+.glass-button:disabled {
+  background: #343434;
+  opacity: 0.65;
 }
 </style>
